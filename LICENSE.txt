@@ -1,0 +1,64 @@
+AI-Human-StructuresDesignCraft
+FREE RESEARCH LICENCE ("e-mail ware")  -  Version 1.0, November 2026
+
+Copyright (c) 2026 Subh Engineering - Dr.-Eng. Moaid Subh. All rights reserved.
+
+AI-Human-StructuresDesignCraft (the Launch Platform and the three programs of the research PO-26-02
+"Preparing Structural Engineering for the AI Age": Phase I AI Effectiveness in Concrete Design, Phase II
+AI-Human Effectiveness in Concrete Design, Phase III AI-Human Design Packaging) is FREE SOFTWARE in the
+following sense.
+
+1. FREE USE
+   You may install and use the software free of charge for research, teaching and learning, at universities,
+   research institutes, schools and at home, and in professional training.
+
+2. THE ONE CONDITION - REGISTRATION BY E-MAIL
+   Each user sends ONE e-mail to the author, software.dr.subh@gmail.com, telling who he or she is
+   (name, student / researcher / lecturer / engineer, university or company, country).
+   The program prepares this e-mail in the window "Free registration"; you send it from your own e-mail.
+   The purpose is to know the people who use the software and to build a network of scientists, lecturers
+   and students who work on AI in structural engineering.
+
+3. SHARING
+   You may give the UNCHANGED installer to others free of charge. Every new user registers himself
+   (point 2). You may not sell the software, include it in a product for sale, or offer it as a paid service.
+
+4. NO CHANGES, NO REVERSE ENGINEERING
+   You may not modify, decompile or disassemble the software, or remove the author's name, this licence or
+   the registration window.
+
+5. CITATION
+   When you publish work (thesis, paper, report, lecture) that uses the software or its results, please cite:
+   Subh, M. (2026). AI-Human-StructuresDesignCraft - research program PO-26-02 "Preparing Structural
+   Engineering for the AI Age". Subh Engineering.
+
+6. A RESEARCH INSTRUMENT - NOT DESIGN SOFTWARE
+   The software is made for research and teaching about the use of artificial intelligence in structural
+   engineering. It is NOT design software for real structures. Its case is the cross-section of a
+   non-prestressed, singly reinforced rectangular concrete beam in flexure (ACI 318-25). Every result must be
+   checked by a qualified engineer. The author accepts no responsibility for any use of the results.
+
+7. NO WARRANTY
+   The software is provided "AS IS", without warranty of any kind, express or implied, including fitness for a
+   particular purpose. In no event shall the author be liable for any claim, damages or other liability
+   arising from the use of the software.
+
+8. AI SERVICES AND KEYS
+   The software can ask language models of third parties (OpenAI, Anthropic, Google Gemini, a local model
+   through Ollama). You use your own key or connection, and the terms and costs of that provider apply. The
+   software sends only the data of the design case, never personal data. Keys are stored encrypted on your
+   computer and never sent to the author.
+
+9. CODES AND STANDARDS
+   ACI CODE-318-25 and the other publications named in the software are the property of their publishers.
+   No text of these codes is included; the software names clause numbers only. Read the wording in your own
+   licensed copy.
+
+10. PRIVACY
+   The software sends nothing to the author by itself. The registration e-mail is sent by you. The author
+   uses the data of the e-mail only to contact you about this research and the network and never gives it to
+   others. You may ask at any time, by e-mail, that your data be deleted.
+
+By installing or using the software you accept this licence.
+
+Dr.-Eng. Moaid Subh  -  Subh Engineering  -  software.dr.subh@gmail.com
